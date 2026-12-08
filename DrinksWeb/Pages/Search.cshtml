@@ -27,7 +27,7 @@ else if (Model.Results.Count > 0)
         @foreach (var drink in Model.Results)
         {
             <li class="list-group-item">
-                <a asp-page="/Details" asp-route-id="@drink.IdDrink">@drink.StrDrink</a>
+                <a asp-page="/Drinks" asp-route-id="@drink.IdDrink">@drink.StrDrink</a>
             </li>
         }
     </ul>

@@ -6,6 +6,6 @@ namespace DrinkWeb.Models
 {
     public class CategoryWrapper
     {
-        public List<Category>? Drinks { get; set; }
+        public List<Category>? Categories { get; set; }
     }
 }

@@ -1,0 +1,16 @@
+﻿@page "{category}"
+@model DrinkWeb.Pages.CategoryModel
+@{
+    ViewData["Title"] = "Category";
+}
+
+<h1>Search by name</h1>
+
+<ul class="list-group">
+    @foreach (var drink in Model.Wrapper.Drinks)
+    {
+        <li class="list-group-item">
+            <a asp-page="/Drinks" asp-route-id="@drink.IdDrink">@drink.StrDrink</a>
+        </li>
+    }
+</ul>

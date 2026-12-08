@@ -19,12 +19,12 @@ namespace DrinkWeb.Pages
         public async Task OnGet()
         {
             var result = await _apiService.GetAllCategories();
-            if (result?.Drinks == null)
+            if (result?.Categories == null)
             {
                 ErrorMessage = "Couldn't load categories. Try again later.";
                 return;
             }
-            Categories = result.Drinks;
+            Categories = result.Categories;
         }
     }
 }

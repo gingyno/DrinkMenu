@@ -16,7 +16,7 @@ else
         @foreach (var category in Model.Categories)
         {
             <li class="list-group-item">
-                <a asp-page="/Drinks" asp-route-category="@category.StrCategory">@category.StrCategory</a>
+                <a asp-page="/Category" asp-route-category="@category.StrCategory">@category.StrCategory</a>
             </li>
         }
     </ul>
