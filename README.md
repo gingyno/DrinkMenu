@@ -29,5 +29,39 @@ I am creating this project in order to learn, how data is grabbed from API's and
    <img width="855" height="369" alt="image" src="https://github.com/user-attachments/assets/4580aefd-3c21-41dd-ae26-7461f9e13e44" />
    
    *After typing in 'yes' for search by drink name*
+
+### Running Razor Pages:
+
+1. Install the [.NET 10 SDK](https://dotnet.microsoft.com/download) and clone the repository:
+2. Start the website:
+3. Open the address shown in the terminal (for example `https://localhost:7123`) in your browser.
+4. Use **Categories** to browse drinks by category, or **Search** to find a drink by name. Click a drink to see its recipe table.
+<img width="1279" height="614" alt="image" src="https://github.com/user-attachments/assets/4c6e436c-197b-4ca1-a8bb-d78f7a683586" />
+
+   *Choice menu where you can choose to search by category or by drink name*
+
+<img width="760" height="367" alt="image" src="https://github.com/user-attachments/assets/8d6008cb-c851-4726-9ce7-8b7c68ef6973" />
    
-**This project is still being updated, so it is not finished and for now does not have razor pages! :))**
+   *Search by name*
+
+<img width="760" height="469" alt="image" src="https://github.com/user-attachments/assets/a68e8dbf-a10b-40a9-8710-fde0a11da0de" />
+   
+   *Search by name results*
+   
+<img width="790" height="396" alt="image" src="https://github.com/user-attachments/assets/fbe92385-8ce1-48eb-8991-8d78cf0c1e2c" />
+   
+   *Search by category*
+
+<img width="754" height="409" alt="image" src="https://github.com/user-attachments/assets/450fc838-4058-4269-b20c-d5852a3d0db3" />
+   
+   *After choosing beer*
+
+<img width="765" height="439" alt="image" src="https://github.com/user-attachments/assets/f620ea81-3dc9-4d43-8403-7102cfc68fb4" />
+   
+   *After a specific name*
+
+**Using Visual Studio instead:** open `DrinkMenu.slnx`, right-click `DrinkWeb` → **Set as Startup Project**, then press **F5**.
+
+An internet connection is required, because the data comes from [TheCocktailDB API](https://www.thecocktaildb.com/api.php).
+
+**This project is still being updated, so it is not fully finished! :))**
