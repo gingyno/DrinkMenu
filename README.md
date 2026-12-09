@@ -3,6 +3,10 @@ I am creating this project in order to learn how data is grabbed from APIs and h
 
 *The project idea came from [The C# Academy, Drinks Info project](https://www.thecsharpacademy.com/project/15/drinks) and the data is from [TheCocktailDB API](https://www.thecocktaildb.com/api.php).*
 
+## Built with
+
+C# · .NET 10 · ASP.NET Core Razor Pages · Spectre.Console · HttpClient · System.Text.Json · Bootstrap
+
 ### How the project functions for now:
 1. Run without debugging in Visual Studio or your IDE of your choice, or from the terminal:
 
