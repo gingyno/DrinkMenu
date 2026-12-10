@@ -87,4 +87,5 @@ C# · .NET 10 · ASP.NET Core Razor Pages · Spectre.Console · HttpClient · Sy
 An internet connection is required, because the data comes from [TheCocktailDB API](https://www.thecocktaildb.com/api.php).
 
 **This project is still being updated, so it is not fully finished! :))**
+
 **AI was used as a learning aid for explanations, documentation and debugging.**
